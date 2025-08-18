@@ -1,90 +1,82 @@
-# SystemsNHD
-🏗️ Nunez Home Development — SQLite Dashboard
+# 🏗️ Nunez Home Development — SQLite Dashboard  
 
-A lightweight construction management dashboard built with Streamlit and SQLite.
-It provides an all-in-one tool for tracking projects, employees, payroll, business costs, and analytics — without needing a big external database or server.
+A lightweight **construction management dashboard** built with [Streamlit](https://streamlit.io/) and [SQLite](https://www.sqlite.org/).  
+It provides an **all-in-one tool** for tracking **projects, employees, payroll, business costs, and analytics** — without needing a big external database or server.  
 
-✨ Features
+---
 
-Projects: Add, edit, delete, and track cost, revenue, deadlines, and status.
+## ✨ Features  
+- **Projects**: Add, edit, delete, and track cost, revenue, deadlines, and status.  
+- **Employees**: Manage employee records and hourly rates.  
+- **Time Entries**: Log work hours per employee.  
+- **Business Costs**: Record expenses with validation.  
+- **Analytics**:  
+  - Project profitability (revenue vs cost).  
+  - Weekly payroll summary by employee.  
+- **Local Persistence**: Data stored in a single SQLite file (`nunez_dashboard.db`).  
+- **Backup**: Download and share the database file.  
 
-Employees: Manage employee records and hourly rates.
+---
 
-Time Entries: Log work hours per employee.
+## 🚀 Quick Start  
 
-Business Costs: Record expenses with validation.
-
-Analytics:
-
-Project profitability (revenue vs cost).
-
-Weekly payroll summary by employee.
-
-Local Persistence: Data stored in a single SQLite file (nunez_dashboard.db).
-
-Backup: Download and share the database file.
-
-🚀 Quick Start
-1. Clone or Download
+### 1. Clone or Download  
+```bash
 git clone https://github.com/<your-org>/<repo>.git
 cd <repo>
+```
 
-2. Install Requirements
-
-Python 3.9+ recommended.
-
+### 2. Install Requirements  
+Python 3.9+ recommended.  
+```bash
 pip install streamlit pandas pytz
+```
 
-3. Run the Dashboard
+### 3. Run the Dashboard  
+```bash
 streamlit run dashboard_sqlite.py
+```
 
+The app will open in your browser at `http://localhost:8501`.  
 
-The app will open in your browser at http://localhost:8501.
+---
 
-📂 Database
+## 📂 Database  
+- The SQLite database file is **created automatically** as `nunez_dashboard.db`.  
+- To back up your data, copy or download this file from within the app.  
+- You can also open it with tools like [DB Browser for SQLite](https://sqlitebrowser.org/).  
 
-The SQLite database file is created automatically as nunez_dashboard.db.
+---
 
-To back up your data, copy or download this file from within the app.
+## 🔒 Security Notes  
+- This dashboard is designed for **local or internal use**.  
+- If you want to deploy it on the internet:  
+  - Add **authentication** (e.g., [streamlit-authenticator](https://github.com/mkhorasani/streamlit-authenticator)).  
+  - Run behind a **VPN** or private network.  
+  - Use a stronger database (e.g., PostgreSQL) if multiple users access it.  
 
-You can also open it with tools like DB Browser for SQLite.
+---
 
-🔒 Security Notes
+## 📊 Example Screenshots  
 
-This dashboard is designed for local or internal use.
+- **Projects Management**  
+  ![Projects tab screenshot](docs/screenshots/projects.png)  
 
-If you want to deploy it on the internet:
+- **Weekly Payroll Summary**  
+  ![Payroll analytics screenshot](docs/screenshots/payroll.png)  
 
-Add authentication (e.g., streamlit-authenticator).
+---
 
-Run behind a VPN or private network.
+## 🛠️ Tech Stack  
+- **Frontend**: Streamlit  
+- **Database**: SQLite  
+- **Language**: Python 3  
 
-Use a stronger database (e.g., PostgreSQL) if multiple users access it.
+---
 
-📊 Example Screenshots
-
-Projects Management
-
-
-Weekly Payroll Summary
-
-
-🛠️ Tech Stack
-
-Frontend: Streamlit
-
-Database: SQLite
-
-Language: Python 3
-
-🤝 Contributing
-
-Fork this repo
-
-Create a feature branch (git checkout -b feature/new-idea)
-
-Commit your changes (git commit -m 'Add new idea')
-
-Push to your branch (git push origin feature/new-idea)
-
-Create a Pull Request
+## 🤝 Contributing  
+1. Fork this repo  
+2. Create a feature branch (`git checkout -b feature/new-idea`)  
+3. Commit your changes (`git commit -m 'Add new idea'`)  
+4. Push to your branch (`git push origin feature/new-idea`)  
+5. Create a Pull Request  
