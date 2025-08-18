@@ -19,8 +19,8 @@ import pytz
 # -----------------------
 # Config
 # -----------------------
-st.set_page_config(page_title="Nunez Dashboard (SQLite)", layout="wide")
-DB_PATH = "nunez_dashboard.db"
+st.set_page_config(page_title="=Dashboard (SQLite)", layout="wide")
+DB_PATH = "nhd_dashboard.db"
 
 
 # -----------------------
@@ -118,7 +118,7 @@ def delete_rows(conn, table_name, ids):
 conn = get_conn()
 init_db(conn)
 
-st.title("🏗️ Nunez Home Development — SQLite Dashboard")
+st.title("🏗️ Home Development — SQLite Dashboard")
 # Get Pacific Time (Portland/Hood River = US/Pacific)
 pacific = pytz.timezone("US/Pacific")
 now_pnw = datetime.now(pacific)

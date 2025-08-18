@@ -1,4 +1,4 @@
-# 🏗️ Nunez Home Development — SQLite Dashboard  
+# 🏗️ Home Development — SQLite Dashboard  
 
 A lightweight **construction management dashboard** built with [Streamlit](https://streamlit.io/) and [SQLite](https://www.sqlite.org/).  
 It provides an **all-in-one tool** for tracking **projects, employees, payroll, business costs, and analytics** — without needing a big external database or server.  
@@ -13,7 +13,7 @@ It provides an **all-in-one tool** for tracking **projects, employees, payroll, 
 - **Analytics**:  
   - Project profitability (revenue vs cost).  
   - Weekly payroll summary by employee.  
-- **Local Persistence**: Data stored in a single SQLite file (`nunez_dashboard.db`).  
+- **Local Persistence**: Data stored in a single SQLite file (`nhd_dashboard.db`).  
 - **Backup**: Download and share the database file.  
 
 ---
@@ -42,7 +42,7 @@ The app will open in your browser at `http://localhost:8501`.
 ---
 
 ## 📂 Database  
-- The SQLite database file is **created automatically** as `nunez_dashboard.db`.  
+- The SQLite database file is **created automatically** as `nhd_dashboard.db`.  
 - To back up your data, copy or download this file from within the app.  
 - You can also open it with tools like [DB Browser for SQLite](https://sqlitebrowser.org/).  
 
