@@ -60,10 +60,10 @@ The app will open in your browser at `http://localhost:8501`.
 ## 📊 Example Screenshots  
 
 - **Projects Management**  
-  ![Projects tab screenshot](docs/screenshots/projects.png)  
+  ![Projects tab screenshot](/Users/raullopez/Documents/SystemsNHD/Project-example.png)  
 
 - **Weekly Payroll Summary**  
-  ![Payroll analytics screenshot](docs/screenshots/payroll.png)  
+  ![Payroll analytics screenshot](/Users/raullopez/Documents/SystemsNHD/payroll_example.png)  
 
 ---
 
